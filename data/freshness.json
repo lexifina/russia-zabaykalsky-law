@@ -1,13 +1,13 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-11-28",
+ "as_of": "2026-11-29",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-11-28",
+ "checked_against_official_source": "2026-11-29",
  "totals": {
-  "acts": 1644,
+  "acts": 1648,
   "by_status": {
-   "current": 1640,
-   "pending-change": 4,
+   "current": 1648,
+   "pending-change": 0,
    "stale": 0,
    "unverified": 0,
    "source-unavailable": 0
@@ -18,8 +18,8 @@
    "source": "pravo-zabaykalsky",
    "name": "Zabaykalsky Krai: Official Internet Portal of Legal Information (region75)",
    "state": "available",
-   "last_successful_check": "2026-11-28",
-   "last_successful_contact": "2026-11-28"
+   "last_successful_check": "2026-11-29",
+   "last_successful_contact": "2026-11-29"
   }
  ]
 }
