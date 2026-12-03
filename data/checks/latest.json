@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:19:36Z",
+ "generated": "2026-12-03T06:19:09Z",
  "latest": {
   "pravo-zabaykalsky|russia/zabaykalsky/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1648,
     "source_in_scope": 1648
    },
-   "check_id": "ru-pravo-zabaykalsky-20261202T061157Z",
+   "check_id": "ru-pravo-zabaykalsky-20261203T061130Z",
    "commits": null,
    "corpus": "russia/zabaykalsky/acts",
    "error": null,
-   "finished": "2026-12-02T06:12:37Z",
+   "finished": "2026-12-03T06:12:14Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region75: 1648 law-type documents listed (every page read); 1648 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1648 law-type documents in block region75; newest published 2026-11-27",
    "source": "pravo-zabaykalsky",
-   "started": "2026-12-02T06:11:57Z",
+   "started": "2026-12-03T06:11:30Z",
    "unexplained": 0,
    "update": {
     "parts": []
