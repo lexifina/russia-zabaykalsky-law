@@ -159,23 +159,23 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
+The source readers and builders were developed under Lexifina's direction with AI coding assistants.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
-- Claude Code with Claude Opus 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text or fact. The code is deterministic and runs no model.
