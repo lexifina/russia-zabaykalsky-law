@@ -1,41 +1,25 @@
 {
- "generated": "2026-12-10T01:09:55Z",
+ "generated": "2026-12-11T15:11:53Z",
  "latest": {
   "pravo-zabaykalsky|russia/zabaykalsky/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 2,
-    "match_old": 0,
-    "method": "each sampled entry's own record on the portal (/api/Document?eoNumber=...), its title, number and date signed against the listing's",
-    "sampled": 2
-   },
-   "census": {
-    "checked": 1648,
-    "current": 1648,
-    "gone": 0,
-    "held": 1648,
-    "newest_in_repo": "2026-11-27",
-    "pending": 0,
-    "repo": 1648,
-    "source_in_scope": 1648
-   },
-   "check_id": "ru-pravo-zabaykalsky-20261210T010245Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ru-pravo-zabaykalsky-20261211T150615Z",
    "commits": null,
    "corpus": "russia/zabaykalsky/acts",
-   "error": null,
-   "finished": "2026-12-10T01:03:37Z",
+   "error": "RuntimeError: russia-zabaykalsky-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:16Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region75: 1648 law-type documents listed (every page read); 1648 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 12,
+   "requests": 0,
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -43,23 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "1648 law-type documents in block region75; newest published 2026-11-27",
+   "snapshot": null,
    "source": "pravo-zabaykalsky",
-   "started": "2026-12-10T01:02:45Z",
+   "started": "2026-12-11T15:06:15Z",
    "unexplained": 0,
-   "update": {
-    "parts": []
-   },
-   "verify": {
-    "cycle_days": 1,
-    "examples": [],
-    "held": 13,
-    "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
-    "ok": true,
-    "swept": 13,
-    "versions_checked": 283,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
