@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:12:48Z",
+ "generated": "2026-12-16T15:13:09Z",
  "latest": {
   "pravo-zabaykalsky|russia/zabaykalsky/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-zabaykalsky-20261215T150627Z",
+   "check_id": "ru-pravo-zabaykalsky-20261216T150607Z",
    "commits": null,
    "corpus": "russia/zabaykalsky/acts",
    "error": "RuntimeError: russia-zabaykalsky-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:06:29Z",
+   "finished": "2026-12-16T15:06:08Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-zabaykalsky",
-   "started": "2026-12-15T15:06:27Z",
+   "started": "2026-12-16T15:06:07Z",
    "unexplained": 0,
    "verify": null
   }
